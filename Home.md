@@ -28,6 +28,8 @@ Sci-kit is mainly used to support statistical modeling, but it does nothave the 
 A convolutional neural network (CNN) can be used to acquire insights through a person's MRI and EEG scans to monitor the efficacy of certain mindful practices for an individual
 [Max Planck Institut Leipzig Mind-Brain-Body Dataset][http://fcon_1000.projects.nitrc.org/indi/retro/MPI_LEMON.html]
 
+## **WEEK TWO**
+
 07/12 
 
  Tensors are multidimensional arrays of data (strings, numbers,etc.). Tensors are involved in the development of deep learning models and serves as a data structure for nerual networks within a model
